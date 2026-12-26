@@ -528,6 +528,19 @@ input[type=range]{width:min(145rem,40vw);accent-color:var(--pink);height:24rem;c
 .actions{display:flex;gap:10rem;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:15rem}
 .actions>*{flex:1}
 .settings .actions{flex:none;margin-top:9rem}
+.settings .actions .pill{padding-inline:8rem}
+.settings .version-row{display:flex;flex:none;align-items:center;justify-content:space-between;gap:8rem;padding-inline:6rem}
+.version-row small,.version-row .pill{overflow-wrap:anywhere;white-space:normal;font-size:13rem}
+.settings .text-link{background:none;color:var(--accent);box-shadow:none;padding-inline:2rem;min-height:32rem}
+.save-manager .save-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10rem;margin-top:10rem}
+.save-manager .pill{width:100%;padding-inline:6rem}
+.save-manager p{font-size:13rem;color:var(--muted);overflow-wrap:anywhere;margin-bottom:10rem}
+.save-manager h3 small{margin-left:auto}
+.save-manager .text-link{margin-top:6rem}
+@media(max-width:310px){
+ .settings .actions .pill .ico{display:none}
+ .settings .actions .pill{padding-inline:2px}
+}
 .settings .hint{text-align:center;margin-top:10rem;font-size:12rem}
 .settings .scroll{
  border-radius:var(--radius);
@@ -1152,7 +1165,7 @@ Provided by SIL’s Non-Roman Script Initiative. Contact us at nrsi@sil.org.
     </script>
     <script defer src="./assets/art.js?v=255d5edcc000" onerror="assetFailed()"></script>
 <script defer src="./assets/audio.js?v=c794d2a74c73" onerror="assetFailed()"></script>
-<script defer src="./assets/game.js?v=a65eb7b3b170" onerror="assetFailed()"></script>
+<script defer src="./assets/game.js?v=bd44de3061bd" onerror="assetFailed()"></script>
 
 </body>
 </html>
